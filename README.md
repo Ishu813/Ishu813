@@ -169,7 +169,7 @@ A backend-focused application for generating and managing shortened URLs.
   <a href="https://www.linkedin.com/in/ishu-agrawal-b64930285/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:ishu.agrawal.mec23@itbhu.ac.in">
+  <a href="mailto:ishua383@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/Ishu813">
@@ -179,14 +179,4 @@ A backend-focused application for generating and managing shortened URLs.
 
 <p align="center">
   <strong>Open to full-time Software Engineering opportunities in 2027.</strong>
-</p>
-
----
-
-<p align="center">
-  <strong>Design. Develop. Deliver.</strong>
-</p>
-
-<p align="center">
-  <em>Building meaningful software, solving real-world problems and continuously learning.</em>
 </p>
